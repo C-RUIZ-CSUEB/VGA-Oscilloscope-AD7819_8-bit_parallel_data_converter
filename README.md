@@ -30,8 +30,7 @@ The design focuses on precise timing synchronization between the FPGA’s digita
 *(Assign `switch`, `hsync`, `vsync`, and the 12-bit VGA color channels to the standard Basys 3 onboard pins in your `.xdc` constraints file to ensure proper functionality.)*
 
 ## Repository Structure
-- `/src`: Primary Verilog design file (`vga_oscilloscope.v`).
-- `/sim`: Simulation testbench (`vga_scope_tb.v`) used for timing verification.
+- `/src`: Primary Verilog design file (`oscilloscope.v`), Simulation testbench (`testbench.v`) used for verification.
 - `/docs`: Full technical documentation including the `FPGA_VGA_Oscilloscope_Design_Report.pdf`.
 
 ## How to Deploy
@@ -39,3 +38,10 @@ The design focuses on precise timing synchronization between the FPGA’s digita
 2. **Synthesis:** Open the project in Xilinx Vivado and add the source files from `/src`.
 3. **Implementation:** Generate the bitstream and program the **Artix-7 FPGA**.
 4. **Documentation:** Reference `docs/FPGA_VGA_Oscilloscope_Design_Report.pdf` for detailed hardware schematics and timing analysis.
+
+## Images
+<p align="center">
+<img src="./images/20241205_144409.jpg" width="48%" alt="Oscilloscope waveform of 200kHz frequency from ADC"> <img src="./images/Simulation.png" width="48%" alt="Simulation waveform given by datasheet of ADC">
+</p> 
+
+   
