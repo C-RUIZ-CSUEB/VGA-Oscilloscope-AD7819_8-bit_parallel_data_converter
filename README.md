@@ -22,7 +22,7 @@ The design focuses on precise timing synchronization between the FPGA’s digita
 * `/docs`: Full technical documentation including the `FPGA_VGA_Oscilloscope_Design_Report.pdf`.
 
 #How to Deploy
-1. Hardware: Interface the AD7819 ADC with the Basys 3 PMOD headers as defined in the source constraints.
-2. Synthesis: Open the project in Xilinx Vivado and add the source files from /src.
-3. Implementation: Generate the bitstream and program the Artix-7 FPGA.
-4. Documentation: Reference docs/FPGA_VGA_Oscilloscope_Design_Report.pdf for detailed hardware schematics and timing analysis.
+1. **Hardware**: Interface the AD7819 ADC with the Basys 3 PMOD headers as defined in the source constraints.
+2. **Synthesis**: Open the project in Xilinx Vivado and add the source files from /src.
+3. **Implementation**: Generate the bitstream and program the Artix-7 FPGA.
+4. **Documentation**: Reference docs/FPGA_VGA_Oscilloscope_Design_Report.pdf for detailed hardware schematics and timing analysis.
