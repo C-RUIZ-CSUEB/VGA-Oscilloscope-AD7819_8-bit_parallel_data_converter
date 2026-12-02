@@ -43,6 +43,6 @@ The design focuses on precise timing synchronization between the FPGA’s digita
 <p align="center">
 <img src="./images/20241205_144409.jpg" width="48%" alt="Oscilloscope waveform of 200kHz frequency from ADC"> <img src="./images/Simulation.png" width="48%" alt="Simulation waveform given by datasheet of ADC">
 </p> 
-<img src="./images/C.R_S.N_working_oscilloscope.jpg" width="48%" alt="Oscilloscope waveform of 200kHz frequency from ADC">
+<img src="./images/C.R_S.N_working_oscilloscope.jpg" alt="Fully functional Oscilloscope, super proud of it ">
 
    
