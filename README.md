@@ -1,7 +1,7 @@
 # Real-Time Digital Oscilloscope (FPGA & VGA)
 
-**Engineers**: Nahom Solomon & Christopher Ruiz-Guerra
-**Hardware**: Xilinx Artix-7 (Basys 3) | AD7819 8-Bit Parallel ADC
+**Engineers**: Nahom Solomon & Christopher Ruiz-Guerra\
+**Hardware**: Xilinx Artix-7 (Basys 3) | AD7819 8-Bit Parallel ADC\
 **Language**: Verilog HDL
 
 ## Project Overview
