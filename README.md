@@ -9,7 +9,7 @@ This project implements a fully functional ***Digital Oscilloscope*** on a ***Ba
 
 The design focuses on precise timing synchronization between the FPGA’s digital logic and the ADC’s analog-to-digital conversion process, utilizing a custom circular buffer for seamless waveform rendering.
 
-#Technical Features
+# Technical Features
 * **SAR ADC Control Logic**: Developed a custom Verilog state machine to manage the Successive Approximation Register (SAR) timing, specifically handling `CONVST`, `BUSY`, and `RD `signals.
 * **Real-Time VGA Visualization**: Engineered a 25MHz pixel clock and synchronization logic (`hsync/vsync`) to map 8-bit digital values to vertical Y-axis pixels across a 640-pixel horizontal buffer.
 * **Circular Data Buffer**: Implemented an internal memory buffer that stores 640 samples, allowing for continuous, flicker-free waveform updates at a 60Hz refresh rate.
